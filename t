@@ -1,0 +1,12 @@
+{
+  "showDialog": true,
+  "versionCode": 450903,
+  "versionName": "45.9.3",
+  "forceUpdate": true,
+  "changelogTitle": "Update MN-TikTok Pro 44.9.3",
+  "changelog": "• New UI Design\n• Bug Fixes\n• Performance Improved\n• Added New Features\n• Please update to continue",
+  "patchedBy": "Patched By Ismail Mods - Telegram: @APK_MN312001",
+  "updateButtonText": "Update Now",
+  "laterButtonText": "Later",
+  "updateUrl": "https://shortxlinks.in/TikTok-Pro"
+}
